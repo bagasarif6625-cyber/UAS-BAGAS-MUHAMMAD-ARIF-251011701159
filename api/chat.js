@@ -2,10 +2,10 @@
 // API key hanya dibaca di server, tidak pernah dikirim ke browser.
 
 const MODEL_CADANGAN = 'openrouter/free';
-const PANJANG_MAKS = 12000;
+const PANJANG_MAKS = 6000;
 
 const TINGKAT = {
-  sd: 'anak SD. Pakai kalimat pendek, kata-kata yang sangat sederhana, hindari istilah sulit, dan beri contoh dari kehidupan anak (sekolah, bermain, rumah).',
+  sd: 'pemula yang baru pertama kali mendengar materi ini. Gaya santai. Pakai kalimat pendek, kata-kata yang sangat sederhana, hindari istilah sulit, dan beri contoh dari kehidupan anak (sekolah, bermain, rumah).',
   sma: 'siswa SMA atau masyarakat umum. Pakai bahasa santai tetapi tetap akurat, dan jelaskan setiap istilah teknis saat pertama kali muncul.',
   mahasiswa: 'mahasiswa. Jelaskan secara ringkas dan praktis, gunakan istilah teknis yang tepat beserta artinya, dan sertakan contoh penerapan nyata.',
 };
@@ -59,7 +59,7 @@ module.exports = async function handler(req, res) {
       headers: {
         Authorization: `Bearer ${apiKey}`,
         'Content-Type': 'application/json',
-        'X-Title': 'Penjelas Materi UAS',
+        'X-Title': 'AntiPusing UAS',
       },
       body: JSON.stringify({
         model,
